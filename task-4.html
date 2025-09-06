@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Wireless Headphones - TechShop</title>
+  <link rel="stylesheet" href="task-4.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">TechShop</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Deals</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">🛒 Cart (0)</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Product Section -->
+        <section class="product-section fade-in">
+            <div class="product-grid">
+                <!-- Image Gallery -->
+                <div class="image-gallery">
+                    <div class="main-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e91e9024-ca58-4495-b78a-9bc80c4887a2.png" alt="Premium wireless headphones in black with sleek design and comfortable ear cushions" id="mainImage" />
+                    </div>
+                    <div class="thumbnail-grid">
+                        <div class="thumbnail active" onclick="changeImage('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0ffc520d-31d4-4db4-a923-fcb7810d12e4.png')">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/092097ed-99f5-4ab4-9fdc-ac5224cdf61c.png" alt="Front view of wireless headphones showing sleek design" />
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7a9c222b-ca2c-4d74-bdaa-185a450fcdd0.png')">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/22a5d772-74be-499a-9737-e3bb07d71dd1.png" alt="Side view showing headband adjustment and comfortable padding" />
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d7e33713-a1f8-4b91-ba6a-3ff36ebb383b.png')">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ab9751e4-8032-4593-939b-53c92f597d71.png" alt="Folded compact design for easy storage and portability" />
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/66e51a55-8408-4687-a65e-8211f109f782.png')">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5c67deb1-c620-49e0-a622-d2da92a157b3.png" alt="Person wearing headphones enjoying music with comfortable fit" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="product-details">
+                    <h1>Premium Wireless Headphones Pro X</h1>
+                    <div class="rating">
+                        <div class="stars">★★★★★</div>
+                        <span class="review-count">(428 reviews)</span>
+                    </div>
+                    
+                    <div class="price">
+                        $199.99 <span class="original-price">$249.99</span>
+                        <span class="discount">20% OFF</span>
+                    </div>
+
+                    <p>Experience crystal-clear audio with our premium wireless headphones featuring active noise cancellation, 30-hour battery life, and premium comfort design.</p>
+
+                    <!-- Variants -->
+                    <div class="variants">
+                        <div class="variant-group">
+                            <h3>Color:</h3>
+                            <div class="variant-options">
+                                <div class="color-option selected" style="background-color: #1f2937;" onclick="selectColor(this, 'Black')" title="Matte Black"></div>
+                                <div class="color-option" style="background-color: #6b7280;" onclick="selectColor(this, 'Silver')" title="Silver Metallic"></div>
+                                <div class="color-option" style="background-color: #dc2626;" onclick="selectColor(this, 'Red')" title="Crimson Red"></div>
+                                <div class="color-option" style="background-color: #059669;" onclick="selectColor(this, 'Green')" title="Forest Green"></div>
+                            </div>
+                        </div>
+
+                        <div class="variant-group">
+                            <h3>Size:</h3>
+                            <div class="variant-options">
+                                <div class="variant-option selected" onclick="selectVariant(this, 'Standard')">Standard</div>
+                                <div class="variant-option" onclick="selectVariant(this, 'Large')">Large</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selector -->
+                    <div class="quantity-selector">
+                        <span>Quantity:</span>
+                        <button class="quantity-btn" onclick="changeQuantity(-1)">-</button>
+                        <input type="number" class="quantity-input" id="quantity" value="1" min="1" max="10">
+                        <button class="quantity-btn" onclick="changeQuantity(1)">+</button>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" onclick="addToCart()">
+                            🛒 Add to Cart
+                        </button>
+                        <button class="btn btn-secondary" onclick="buyNow()">
+                            ⚡ Buy Now
+                        </button>
+                    </div>
+
+                    <div class="shipping-info">
+                        <p>✅ Free shipping on orders over $50</p>
+                        <p>✅ 30-day money-back guarantee</p>
+                        <p>✅ 2-year warranty included</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Description -->
+        <section class="description-section fade-in">
+            <h2>Product Description</h2>
+            <div class="description-content">
+                <p>The Premium Wireless Headphones Pro X redefine audio excellence with cutting-edge technology and unparalleled comfort. Designed for audiophiles and casual listeners alike, these headphones deliver an immersive sound experience that transports you to the heart of your music.</p>
+                
+                <p>Featuring advanced active noise cancellation technology, the Pro X creates a personal sound sanctuary, blocking out up to 95% of ambient noise. Whether you're commuting, working, or relaxing at home, enjoy pure, uninterrupted audio bliss.</p>
+
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">🔋</div>
+                        <h3>30-Hour Battery</h3>
+                        <p>Enjoy up to 30 hours of continuous playback with active noise cancellation enabled</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🎵</div>
+                        <h3>Hi-Fi Sound</h3>
+                        <p>40mm dynamic drivers deliver rich, detailed audio across the entire frequency range</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🎤</div>
+                        <h3>Crystal Clear Calls</h3>
+                        <p>Beamforming microphones ensure your voice comes through clearly on calls</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Multi-Device Pairing</h3>
+                        <p>Connect to two devices simultaneously and switch seamlessly between them</p>
+                    </div>
+                </div>
+
+                <h3>Technical Specifications:</h3>
+                <ul>
+                    <li>Driver Size: 40mm dynamic drivers</li>
+                    <li>Frequency Response: 20Hz - 20kHz</li>
+                    <li>Bluetooth: 5.2 with aptX HD support</li>
+                    <li>Battery: 1000mAh lithium polymer</li>
+                    <li>Charging: USB-C fast charging (3 hours full charge)</li>
+                    <li>Weight: 285g</li>
+                    <li>Materials: Aluminum alloy frame, protein leather ear cushions</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews-section fade-in">
+            <h2>Customer Reviews</h2>
+            <div class="reviews-summary">
+                <div class="average-rating">4.8</div>
+                <div class="stars">★★★★★</div>
+                <p>Based on 428 reviews</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Sarah Johnson</span>
+                        <span class="review-date">October 15, 2023</span>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">Absolutely love these headphones! The sound quality is incredible and the noise cancellation works perfectly. Battery life is as advertised. Very comfortable for long listening sessions.</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Mike Chen</span>
+                        <span class="review-date">October 12, 2023</span>
+                    </div>
+                    <div class="stars">★★★★☆</div>
+                    <p class="review-text">Great build quality and excellent sound. The only reason I'm giving 4 stars is that the ear cushions could be slightly more breathable for extended use. Otherwise, fantastic product!</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Emily Rodriguez</span>
+                        <span class="review-date">October 8, 2023</span>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">Best headphones I've ever owned! The audio clarity is mind-blowing, and the comfort is unmatched. The quick charge feature is a lifesaver when I forget to charge overnight.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Warranty</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2023 TechShop. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="task-4.js"></script>
+</body>
+</html>
+
